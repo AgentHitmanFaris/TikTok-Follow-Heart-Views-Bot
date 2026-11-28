@@ -9,3 +9,7 @@ links: https://fuckingfast.net/2piwhx0ogtxb
 ModbusSlave_Tool
 v = 1.0.0
 links: https://fuckingfast.net/h8wliod8jasr
+
+AnthemScore
+v = 1.0.0
+links: intesting

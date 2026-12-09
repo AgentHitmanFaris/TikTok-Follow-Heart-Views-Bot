@@ -15,5 +15,5 @@ v = 1.0.0
 links: intesting
 
 Sayatoo
-v = 3.0.0
+v = 1.0.0
 links: https://fuckingfast.net/h8wliod8jasr

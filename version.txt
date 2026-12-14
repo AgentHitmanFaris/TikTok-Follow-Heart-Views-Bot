@@ -3,17 +3,17 @@ v = 3.5.0.0
 links: https://fuckingfast.net/6wo0zaxqnh0v
 
 ModbusPoll_Tool
-v = 1.0.3
+v = 1.0.3.o
 links: https://fuckingfast.net/2piwhx0ogtxb
 
 ModbusSlave_Tool
-v = 1.0.0
+v = 1.0.0.o
 links: https://fuckingfast.net/h8wliod8jasr
 
 AnthemScore
-v = 1.0.0
+v = 1.0.0.o
 links: intesting
 
 Sayatoo
-v = 1.0.0
+v = 1.0.0.o
 links: https://fuckingfast.net/8djjgda670ys

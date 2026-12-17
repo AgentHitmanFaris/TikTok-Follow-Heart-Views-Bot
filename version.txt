@@ -19,5 +19,5 @@ v = 1.0.0.0
 links: https://fuckingfast.net/8djjgda670ys
 
 Universal Patcher
-v = 1.0.0.0
+v = 1.0.0.1
 links: https://fuckingfast.net/8djjgda670ys
